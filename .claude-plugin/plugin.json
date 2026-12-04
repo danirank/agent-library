@@ -1,0 +1,6 @@
+{
+  "name": "agent-library",
+  "version": "0.1.0",
+  "description": "Shared, reviewed Claude Code agents for reuse across projects. Agents are added only through reviewed pull requests.",
+  "author": { "name": "TODO-owner" }
+}
