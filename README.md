@@ -14,10 +14,10 @@ Every agent must meet the criteria in [CONTRIBUTING.md](CONTRIBUTING.md). Nobody
 
 ## Install
 
-Via the marketplace in the agent-team repo:
+Via the marketplace in the agent-team repo (private repos: use the full HTTPS URL so git uses your existing credentials):
 
 ```
-/plugin marketplace add danirank/agent-team
+/plugin marketplace add https://github.com/danirank/agent-team.git
 /plugin install agent-library@agent-team-plugins
 ```
 
