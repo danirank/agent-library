@@ -1,6 +1,6 @@
 # agent-library
 
-A Claude Code plugin with shared, reviewed agents for reuse across projects. Agents appear in Claude Code as `agent-library:<name>`. The team manager in the [agent-team](https://github.com/TODO-owner/agent-team) plugin searches this library first when it proposes a team.
+A Claude Code plugin with shared, reviewed agents for reuse across projects. Agents appear in Claude Code as `agent-library:<name>`. The team manager in the [agent-team](https://github.com/danirank/agent-team) plugin searches this library first when it proposes a team.
 
 ## How agents get here
 
@@ -17,7 +17,7 @@ Every agent must meet the criteria in [CONTRIBUTING.md](CONTRIBUTING.md). Nobody
 Via the marketplace in the agent-team repo:
 
 ```
-/plugin marketplace add TODO-owner/agent-team
+/plugin marketplace add danirank/agent-team
 /plugin install agent-library@agent-team-plugins
 ```
 
